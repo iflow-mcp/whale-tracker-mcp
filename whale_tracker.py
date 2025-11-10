@@ -95,6 +95,10 @@ def query_whale_activity(blockchain: Optional[str] = None) -> str:
         return f"Analyze recent whale transactions on {blockchain}. What patterns do you notice?"
     return "Analyze recent whale transactions across all blockchains. What patterns do you notice?"
 
+def main():
+    """Main entry point for the whale-tracker-mcp server."""
+    mcp.run()
+
 # Run the server directly (optional)
 if __name__ == "__main__":
-    mcp.run()
+    main()
